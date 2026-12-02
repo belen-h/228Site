@@ -14,10 +14,10 @@ header {
 
 /* FROM THE DESK OF */
 header h2 {
-    font-family: courier garamond;
+    font-family: cormorant garamond;
     /* font-style: italic; */
     text-transform: uppercase;
-    font-size: 14px;
+    font-size: 20px;
     /* text-transform: uppercase; */
     font-weight: 400;
     letter-spacing: 4px;
@@ -48,13 +48,13 @@ header h2 {
 /* NAV LINKS */
 header nav a {
     /* font-family: "dm sans", sans-serif; */
-    color: navy;
-    font-family: overpass;
+    color: #F2F0D8;
+    font-family: ibm plex mono;
     font-size: 24px;
     font-weight: 400;
     letter-spacing: .2px;
     text-transform: uppercase;
-    background-color: #DCC17E;
+    background-color: black;
 }
 
 header nav a:hover {
