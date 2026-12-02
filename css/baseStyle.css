@@ -28,18 +28,21 @@ header {
 /* -----------NAME / LOGO -------------------*/
 
 .nameLogo {
+    position: relative;
+    display: inline-block;
+    transition: color 0.3s ease, transform 0.3s ease;
     color: rgb(54, 58, 75);
     font-family: "edu nsw act cursive";
     margin-bottom: 25px;
     font-weight: 400;
-    font-size: 52px;
+    font-size: 82px;
     text-decoration: none;
     text-transform: lowercase;
 }
 
 .nameLogo:hover {
-    font-size: 56px;
-    /* color: red; */
+    transform: translateY(-5px);
+    color: red;
 }
 
 
@@ -60,20 +63,21 @@ header nav a {
     padding: 1%;
     margin: auto;
     text-transform: uppercase;
-    background-color: black;
-    color:#F2F0D8;
+    transition: color 0.3s ease, transform 0.3s ease;
+    /* background-color: black; */
+    color:navy;
     font-family: "ibm plex mono";
     letter-spacing: 2px;
     text-decoration: none;
-    border-bottom: .5px dotted black;
+    /* border-bottom: .5px dotted black; */
 }
 
 
 /*----- HOVER EFFECT----------------------- */
 
 header nav a:hover {
-    font-size: 18px;
-    /* color: red; */
+    color: #D94B40;
+    transform: translateY(-5px);
 }
 
 /*----- PAGE TITLE----------------------- */
@@ -96,6 +100,7 @@ header nav a:hover {
 	flex-direction: column;
 	flex-wrap:nowrap;
     text-align: left;
+    background-color: #EDE7D9;
 }
 
 .reflections h2 {
