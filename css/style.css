@@ -66,3 +66,31 @@ header nav {
     width: 55%;
 }
 
+/* ------MEDIA QUERIES-------- */
+
+/* TABLET */
+@media screen (max-width: 1024px) {
+
+    body {
+        background-attachment: scroll;
+    }
+    
+    header {
+        min-height: 100dvh;
+    }
+
+    header nav {
+        width: 85%;
+    }
+}
+
+/* MOBILE */
+@media  (max-width: 768px) {
+    
+    header nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        width: 90%;
+    }
+}
