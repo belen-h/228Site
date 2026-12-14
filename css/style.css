@@ -88,6 +88,10 @@ header nav {
 
 /* MOBILE */
 @media  (max-width: 600px) {
+
+    h2 {
+        color: black;
+    }
     
     header nav {
         flex-direction: column;
