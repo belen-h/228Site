@@ -53,7 +53,6 @@
         <h3>Entry 4: Typography & Color</h3>
         <h4>November 18, 2026</h4>
 
-        <br>
         <p>
           Coming back to typography and color was an enjoyable challenge. I revisted the feedback I received suring peer critiques about my colors creating a washed out effect, my typography being too fine and small, and my navigation feeling disconnected form the rest of the design. 
         </p>
@@ -109,49 +108,73 @@
           I like how the underlines create a visual seperation between the navigation and the body of the page while keeping everything connected. 
         </p>
 
-        <img class="reflectionImg"
-           src="img/final-about.png" 
+      <div class="imageGroup">
+
+        <figure>
+          <img class="reflectionImg"
+            src="img/final-about.png" 
             alt="About page wirh serif heading, ochre subtitle, underlined navigation, and red hover state.">
-            <p class="attribute">
-                Final About page with revised typography, colors, and navigation hover effects.
-              </p>
-            <img class="reflectionImg"
-           src="img/Inspiration-final.png" 
+
+          <figcaption class="attribute">
+            Final About page with revised typography, colors, and navigation hover effects.
+          </figcaption>
+        </figure>
+
+        <figure>
+          <img class="reflectionImg"
+            src="img/Inspiration-final.png" 
             alt="Inspiration page with a larger serif heading, ochre captions, and three creative profiles">
-              <p class="attribute">
-                Applying my updated typography and color systems to the Inspiration Page
-              </p>
-            <img class="reflectionImg"
-           src="img/sketchbook-final.png" 
+
+         <figcaption class="attribute">
+           Applying my updated typography and color systems to the Inspiration Page
+         </figcaption>
+        </figure>
+
+        <figure>
+          <img class="reflectionImg"
+            src="img/sketchbook-final.png" 
             alt="Sketchbook page with updated typography and navigation above the original checkpoint and exercise links.">
-              <p class="attribute">
-                Applying my updated typography and color systems to the Sketchbook
-              </p>
+          <figcaption class="attribute">
+            Applying my updated typography and color systems to the Sketchbook
+          </figcaption>
+        </figure>
+      </div>
         
         <p>
           I applied the same typography decisions to my process reflections. I made the headings larger, adjusted the paragraph spacing, and gave the dates, captions, and inline code their own styling.
         </p>
-        <img class="reflectionImg"
-           src="img/about-reflection-before.png" 
+
+        <div class="imageGroup">
+          <figure>
+          <img class="reflectionImg"
+            src="img/about-reflection-before.png" 
             alt="">
-             <p class="attribute">
-              Original reflection styling
-            </p>
+
+         <figcaption class="attribute">
+           Original reflection styling
+         </figcaption>
+        </figure>
+
+         <figure>
             <img class="reflectionImg"
-           src="img/process-after.png" 
-            alt="">
-            <p class="attribute">
+              src="img/process-after.png" 
+              alt="">
+           <figcaption class="attribute">
               Revised reflection typography
-            </p>
+           </figcaption>
+          </figure>
+        </div>
+
         <p>
           I also ran into a CSS specificity issue when my caption styling wasn't working. Learning how more specific selectors override others helped me understand why some of my changed weren't appearing. 
         </p>
-            <img class="reflectionImg"
-           src="img/captions-after.png" 
-            alt="">
-              <p class="attribute">
-                New consisted caption styling
-              </p>
+         <img class="reflectionImg"
+           src="img/captions-after.png"
+            alt="Process reflection screenshots">
+          <p class="attribute">
+            New consisted caption Styling
+          </p>
+        
         <p>
           I'm happy with how these revisions turned out. I feel like my website has a clearer visual identity while maingintain the personal journal aesthetic I originally wanted. Next, I want to focus on the organization of my Sketchbook navigation and the presentation of my prcoess entries. 
         </p>
@@ -162,22 +185,35 @@
       <article>
         <h3>Entry 3: Responsive Point of Entry </h3>
         <h4>November 4, 2026</h4>
-        <br>
+
         <p>
           Before making my website responsive, I was frustrated with how differently my background image behaved across devices. On mobile, the image was zoomed into one section of the desk, and the text was extremely small. I experienced a similar issue on my tablet. The desktop version was the only one that looked the way I intended. 
         </p>
+
+      <div class="imageGroup">
+
+        <figure
         <img class="reflectionImg"
-           src="img/desktop.png" 
-            alt="Desktop entry page displaying the full desk photograph with a centered logo and horizontal navigation.">
-            <img class="reflectionImg"
-           src="img/tablet.png" 
-            alt="Original tablet layout showing a zoomed in desk photograph, small logo, and undersized navigation text.">
-            <img class="reflectionImg"
-           src="img/mobile.PNG" 
-            alt="Original mobile layout with a cropped desk photograph, small logo and undersized navigation text.">
+         src="img/desktop.png" 
+         alt="Desktop entry page displaying the full  desk photograph with a centered logo and horizontal navigation.">
         <p class="attribute">
           Testing my original point of entry on my computer, tablet, and phone before making responsive adjustments. 
         </p>
+
+        <img class="reflectionImg"
+         src="img/tablet.png" 
+         alt="Original tablet layout showing a zoomed in desk photograph, small logo, and undersized navigation text.">
+        <p class="attribute">
+          Testing my original point of entry on my computer, tablet, and phone before making responsive adjustments. 
+        </p>
+
+       <img class="reflectionImg"
+         src="img/mobile.PNG"
+         alt="Original mobile layout with a cropped desk photograph, small logo and undersized navigation text.">
+        <p class="attribute">
+          Testing my original point of entry on my computer, tablet, and phone before making responsive adjustments. 
+        </p>
+      </div>
 
         <p>
           After adding the viewport meta tag, the text became larger but the navigation became cramped and extended beyond the screen. I created two breakpoints at 1024px and 600px and experimented with Flexbox to give the navigation more space. I decided to stack the links vertically on mobile, which made them easier to read and interact with. 
@@ -228,7 +264,7 @@
       <article>
         <h3>Entry 2: Interaction as Cohesion</h3>
         <h4>October 28, 2026</h4>
-        <br>
+
         <p>
           After experimenting with transforms and transitions in the Night Sky Lab, I wanted to introduce a more subtle interaction into my Interactive Sketchbook. I applied <code>translateY(-5px)</code> to my navigation links across the website and to the logo on my entry page. I chose a transition of 0.3s ease to make the movement feel smooth. I wanted to provide visual feedback when users hover over a link without distracting them from the content.
         </p>
@@ -248,7 +284,7 @@
       <article>
         <h3>Entry 1: Revision After Peer Review</h3>
         <h4>October 21, 2026</h4>
-        <br>
+
         <p>
           I received mostly positive feedback from Samantha about my website's visual style, navigation and organization. She mentioned that some image captions were difficult to read and the my black navigation buttons sometimes compete with the page headings. I completely agreed with her about the readability, but decided to keep th navigation buttons because I like their label maker inspired appearance and feel they work well with the rest of my website. 
         </p>
@@ -340,7 +376,6 @@
             Having someone else review my website helped me notice small details I had overlooked. Going back and making changes made me realized how quick and easy it is with shared style sheets. 
           </p>
       </article>
-
     </section>
 
 
