@@ -85,7 +85,7 @@ header nav {
 }
 
 /* MOBILE */
-@media  (max-width: 768px) {
+@media  (max-width: 600px) {
     
     header nav {
         flex-direction: column;
