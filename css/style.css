@@ -84,19 +84,23 @@ header nav {
     header nav {
         width: 85%;
     }
+
+    .reflections {
+        padding: 5% 12% 10%;
+    }
 }
 
 /* MOBILE */
 @media  (max-width: 600px) {
-
-    h2 {
-        color: black;
-    }
     
     header nav {
         flex-direction: column;
         align-items: center;
         gap: 20px;
         width: 90%;
+    }
+
+    .reflections {
+        padding: 8% 6% 10%;
     }
 }
