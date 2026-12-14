@@ -48,23 +48,23 @@ header h2 {
 
 .nameLogo:hover {
     transform: translateY(-5px);
-    color: #D94B40;
+    color: #a34332;
 }
 
 /* NAV LINKS */
 header nav a {
     /* font-family: "dm sans", sans-serif; */
     color: #F2F0D8;
-    font-family: ibm plex mono;
-    font-size: 24px;
+    font-family: "Overpass", sans-serif;
+    font-size: 1.254em;
     font-weight: 400;
-    letter-spacing: .2px;
+    letter-spacing: 0.1em;
     text-transform: uppercase;
     background-color: black;
 }
 
 header nav a:hover {
-    color: #D94B40;
+    color: #a34332;
     transform: translateY(-5px);
 }
 
