@@ -75,13 +75,16 @@ header nav {
 /* ------MEDIA QUERIES-------- */
 
 /* TABLET */
-@media screen (max-width: 1024px) {
+@media (max-width: 1024px) {
     
     header {
         min-height: 100dvh;
     }
 
     header nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
         width: 85%;
     }
 
