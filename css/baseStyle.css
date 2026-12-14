@@ -100,6 +100,7 @@ header nav a:hover {
     /* width: 40; */
     /* border: 1px dashed black; */
     font-size: 20px;
+    font-weight: 600;
     line-height: 1.55;
     padding: 5% 20% 10% 20%;
     display: flex;
@@ -131,7 +132,7 @@ header nav a:hover {
 
 .reflections h4 {
     text-align: right;
-    font-size: 15px;
+    font-size: 16px;
     font-style: italic;
 }
 
@@ -140,8 +141,8 @@ header nav a:hover {
 }
 
 .reflections p {
-    font-size: 18px;
-    font-weight: 100;
+    font-size: 22px;
+    font-weight: 400;
     line-height: 1.5;
 }
 

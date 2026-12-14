@@ -49,6 +49,7 @@
     text-decoration: none;
     color: rgb(91 79 78);
     font-weight: 500;
+    transition: color 0.2s ease, transform 5s ease;
 }
 
 
