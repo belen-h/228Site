@@ -1,27 +1,48 @@
 
 /* ----sketchbook nav ------------ */
 
-
-/* #sketchbookNav ul {
-    margin-top: 35px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 30px;
-    list-style: none;
-} */
-
 #sketchbookNav .checkpointList {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    gap: 60px;
+    gap: 40px;
 
-    width: max-content;
-    max-width: 90%;
-    margin: 35px auto 0;
+    /* width: max-content; */
+    width: 86%;
+    margin: 35px auto;
 
     list-style: none;
+}
+
+/* dividers */
+#sketchbookNav .checkpointList > li {
+    width: 100%;
+    border-top: 1px dotted var(--ink);
+    padding-top: 20px;
+}
+
+/* Checkpoint Numbers */
+#sketchbookNav .checkpointHeading {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 25px;
+}
+
+#sketchbookNav .checkpointNumber {
+    font-family: "Overpass", sans-serif;
+    font-size: 1.25rem;
+    font-weight: 400;
+    color: var(--ochre);
+}
+
+#sketchbookNav .checkpointHeading a {
+    font-family: "cormorant Garamond", serif;
+    font-size: 2.2rem;
+    font-weight: 500;
+    font-style: normal;
+    color: var(--ink);
+    border-bottom: none;
 }
 
 #sketchbookNav .exerciseList {
@@ -29,92 +50,33 @@
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    gap: 30px;
+    gap: 15px;
 
-    margin-top: 25px;
-    padding-left: 30px;
+    margin-top: 20px;
+    padding-left: 60px;
 
     list-style: none;
 }
 
-/* #sketchbookNav li ul {
-    align-items: flex-start;
-    padding-left: 30px;
-} */
-
-#sketchbookNav li a {
-    font-style: italic;
-    font-size: 18px;
-    border-bottom: .5px dotted rgb(128 82 65);
-    text-decoration: none;
-    color: rgb(91 79 78);
+#sketchbookNav .exerciseList a {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 1.375em;
     font-weight: 500;
-    transition: color 0.2s ease, transform 5s ease;
+    font-style: normal;
+    color: var(--ink);
+    border-bottom: 1px dotted var(--ochre);
 }
 
 
+/* link styling */
+#sketchbookNav li a {
+display: inline-block;
+text-decoration: none;
+transition: color 0.3s ease, transform 0.3s ease;
+}
+
+/* hover effect */
 #sketchbookNav li a:hover {
-    font-size: 20px;
-    color: red;
+    color: var(--red);
+    transform: translateX(5px);
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-/* ---------  b4 v2 revisions ----------- */
-
-/* section{
-    padding: 35px;
-}
-
-header {
-    margin-top: 25px;
-    text-align: center;
-}
-
-#nameLogo {
-    font-family: edu nsw act cursive;
-    margin-bottom: 25px;
-    font-weight: 400;
-    font-size: 52px;
-    text-decoration: none;
-    text-transform: lowercase;
-}
-
-header nav a {
-    padding: 5px;
-    margin: 60px;
-    text-transform: uppercase;
-    color: black;
-    text-decoration: none;
-    border-bottom: .5px dotted black;
-}
-
-nav a:hover{
-    color: red;
-}
-
-#title {
-    text-align: center;
-    color: rgb(54, 58, 75);
-}
-
-h2{
-    margin-bottom: 10px;
-}
-
-ul {
-    text-align: center;
-    margin: 70px 70px 70px 70px; 
-} */
