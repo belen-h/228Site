@@ -192,67 +192,107 @@
 
       <div class="imageGroup">
 
-        <figure
+        <figure>
         <img class="reflectionImg"
          src="img/desktop.png" 
          alt="Desktop entry page displaying the full  desk photograph with a centered logo and horizontal navigation.">
-        <p class="attribute">
-          Testing my original point of entry on my computer, tablet, and phone before making responsive adjustments. 
-        </p>
+        <figcaption class="attribute">
+          Desktop
+        </figcaption>
+        </figure>
 
+        <figure>
         <img class="reflectionImg"
          src="img/tablet.png" 
          alt="Original tablet layout showing a zoomed in desk photograph, small logo, and undersized navigation text.">
         <p class="attribute">
-          Testing my original point of entry on my computer, tablet, and phone before making responsive adjustments. 
+          Tablet 
         </p>
+        </figure>
 
+        <figure>
        <img class="reflectionImg"
          src="img/mobile.PNG"
          alt="Original mobile layout with a cropped desk photograph, small logo and undersized navigation text.">
         <p class="attribute">
-          Testing my original point of entry on my computer, tablet, and phone before making responsive adjustments. 
+          Mobile 
         </p>
+        </figure>
       </div>
 
         <p>
           After adding the viewport meta tag, the text became larger but the navigation became cramped and extended beyond the screen. I created two breakpoints at 1024px and 600px and experimented with Flexbox to give the navigation more space. I decided to stack the links vertically on mobile, which made them easier to read and interact with. 
         </p>
-        <img class="reflectionImg"
-           src="img/withMetaTag.PNG" 
-            alt="Mobile wntry page after adding the viewport meta tag, showing larger typography and overflowing horizontal navigation.">
+
+        <div class="imageGroup">
+        <figure>
+          <img class="reflectionImg"
+            src="img/withMetaTag.PNG" 
+              alt="Mobile entry page after adding the viewport meta tag, showing larger typography and overflowing horizontal navigation.">
+          <figcaption class="attribute">
+          adding viewport meta tag to entry page
+        </figcaption>
+        </figure>
+
+        <figure>
             <img class="reflectionImg"
            src="img/600.png" 
             alt="Mobile layout at the 600px breakpoint with vertically stacked navigation, an excessively cropped background, and low-contrast heading text.">
-        <p class="attribute">
-          Experimenting with the vieport meta tag and flexbox
-        </p>
+        <figcaption class="attribute">
+          experimenting with flexbox for breakpoints
+        </figcaption>
+        </figure>
+        </div>
 
         <p>
           What surprised me the most was how moving the background image from the body to the header made such a big difference. Since my logo and navigation were already inside the header, it made sense to have the photograph belong to that container as well. I was happy to see more of my desk again, especially because the objects in the photograph are part of the experience I wanted to create. 
         </p>
-        <img class="reflectionImg"
-           src="img/mobile-after.png" 
-            alt="Revised mobile entry page showing more of the desk photograph. readable heading text, and centered vertical navigation.">
+
+        <div class="imageGroup">
+          <figure>
+            <img class="reflectionImg"
+              src="img/mobile-after.png" 
+              alt="Revised mobile entry page showing more of the desk photograph. readable heading text, and centered vertical navigation.">
+            <figcaption class="attribute">
+              Improved background image composition after moving the photograph from the body to the header
+            </figcaption>
+          </figure>
+
+          <figure>
             <img class="reflectionImg"
            src="img/tablet-after.png" 
             alt="Revised tablet entry page displaying more of the original desk composition with centered horizontal navigation.">
-        <p class="attribute">
+        <figcaption class="attribute">
           Improved background image composition after moving the photograph from the body to the header
-        </p>
+        </figcaption>
+        </figure>
+
+      </div>
 
         <p>
           After figuring out the backgroud image, making my reflection responsive felt much easier. I adjusted the padding with each media query to give the text more room, especially on mobile.  
         </p>
+
+        <div class="imageGroup">
+
+          <figure>
         <img class="reflectionImg"
            src="img/reflection-before.PNG" 
             alt="Mobile process reflection with excessive horizontal padding creating a narrow column of text.">
+          <p class="attribute">
+              Before: 20% padding
+            </p>
+</figure>
+            
+<figure>
             <img class="reflectionImg"
            src="img/reflection-after.PNG" 
             alt="Mobile process reflection with reduced horizontal padding, providing a wider and more readable text area.">
-        <p class="attribute">
-          Before and after reducing the hprizontal padding from 20% to 6% on mobile
-        </p>
+            <p class="attribute">
+              After: 6% horizonal padding
+            </p>
+            </figure>
+        </div>
 
         <p>
           I'm amazed at how a few small changes allowed my original desktop experience to translate so well across other screen sizes. I have a better understanding of how containers, Flexbox, and media queries work together. I'm also happy that I was able to preserve the personality of my entry page while making it more functional. 
@@ -294,38 +334,53 @@
           I started by adjusting the image credits on my Inspiration page. They were originally so small and light that they were barely noticeable. I experimented with the font size and darkened the color until they were easier to distinguish from the background while still remaining subtle.
         </p>
 
-        <img class="reflectionImg"
-           src="img/captionBeforeInspiration.png" 
+        <div class="imageGroup">
+          <figure>
+          <img class="reflectionImg"
+            src="img/captionBeforeInspiration.png" 
             alt="Earlier version of the Inspiration page showing Sam Youkilis and Otl Aicher's work with extremely small, pale image credits beneath the photographs.">
-        <p class="attribute">
-          Before: The image credits were so small and light that they were difficult to read against the background.
-        </p>
+          <figcaption class="attribute">
+            Before: The image credits were so small and light that they were difficult to read against the background.
+          </figcaption>
+          </figure>
 
-        <img class="reflectionImg"
-          src="img/captionsAfterInspiration.png" 
-          alt="Updated Inspiration page showing the same two artists with larger, darker brown image credits beneath their photographs.">
-       <p class="attribute">
-          After: I increased the caption size and darkened the color to improve readability while keeping the credits visually subtle.
-        </p>
+          <figure>
+          <img class="reflectionImg"
+            src="img/captionsAfterInspiration.png" 
+            alt="Updated Inspiration page showing the same two artists with larger, darker brown image credits beneath their photographs.">
+        <p class="attribute">
+            After: I increased the caption size and darkened the color to improve readability while keeping the credits visually subtle.
+          </p>
+        </figure>
+
+      </div>
 
         <p>
           I also realized that the captions in my process reflections had a similar problem. Since both used the shared <code>baseStyle.css</code> stylesheet, I improved their readability without having to edit each page individually.
         </p>
 
-         <img class="reflectionImg"
-            src="img/captionBefore.png" 
-            alt="About page process reflection showing two  screenshots with pale beige captions that blend into the cream background.">
-          <p class="attribute">
-           Before: My process documentation captions had a similar readability problem.
-          </p>
+        <div class="imageGroup">
+          <figure>
+            <img class="reflectionImg"
+              src="img/captionBefore.png" 
+              alt="About page process reflection showing two  screenshots with pale beige captions that blend into the cream background.">
 
 
+            <figcaption class="attribute">
+              Before: My process documentation captions had a similar readability problem.
+            </figcaption>
+            </figure>
+
+          <figure>
           <img class="reflectionImg"
             src="img/captionAfter.png" 
             alt="The same About page reflection showing darker captions beneath the screenshots, making the descriptions easier to distinguish from the background.">
-          <p class="attribute">
+
+          <figcaption class="attribute">
             After: I updated the caption styling in my shared stylesheet to make my process documentation easier to read.
-          </p>
+          </figcaption>
+          </figure>
+        </div>
 
           <h5>Revision Two: Organizing my Sketchbook Navigation</h5>
 
@@ -335,18 +390,27 @@
           <p>
             At first, I had trouble aligning the checkpoint headings and exercises. Changing align-items: center to align-items: flex-start helped me achieve the layout I wanted.
           </p>
+
+          <div class="imageGroup">
+            <figure>
           <img class="reflectionImg"
             src="img/sketchbookNav.png" 
             alt="Earlier Sketchbook navigation showing Checkpoint One and its exercises before the navigation was reorganized into multiple checkpoint sections.">
           <p class="attribute">
             Before
           </p>
+        </figure>
+
+        <figure>
           <img class="reflectionImg"
             src="img/sketchbookNavAfter.png" 
             alt="Updated Sketchbook navigation showing separate Checkpoint Two and Checkpoint One headings with exercises indented beneath each checkpoint.">
           <p class="attribute">
             After: I reorganized the navigation into checkpoint sections with indented exercises
           </p>
+        </figure>
+      </div>
+
 
           <h5>
             Revision Three: Improving the Inspiration Page Layout
@@ -354,20 +418,28 @@
           <p>
             While revisiting the Inspiration page, I noticed that the artist descriptions were difficult to follow because the centered text created narrow lines. I reduced the padding and changed the text alignment from centered to left-aligned.
           </p>
-
+          
+        <div class="imageGroup">
+          <figure>
           <img class="reflectionImg"
             src="img/beforepaddingAnd10px.png" 
             alt="Inspiration page with three artist profiles arranged in columns and centered descriptions that wrap into short lines.">
           <p class="attribute">
             Before: Centered descriptions and larger padding created narrow columns with frequent line breaks.
           </p>
+          </figure>
 
+          <figure>
           <img class="reflectionImg"
             src="img/afterPaddingAnd10px.png" 
             alt="Revised Inspiration page with the same three artist profiles, reduced article padding, and left-aligned descriptions that create longer lines of text.">
           <p class="attribute">
             After: I reduced the padding and left-aligned the descriptions.
           </p>
+          </figure>
+
+</div>
+
 
           <h5>
             Looking Back
