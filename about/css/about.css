@@ -1,14 +1,5 @@
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
 
-body {
-    height: 100vph;
-    width: 100vpw;
-}
-article {
+#aboutContent article {
     width:55%;
 	padding: 4.5%;
 }
@@ -20,6 +11,13 @@ article {
     justify-content: center;
     padding: 0% 0% 5% 0%;
     margin: 0% 2.5% 0% 2.5%;
+}
+
+#aboutContent iframe {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
 }
 
 #aboutText {
@@ -38,18 +36,15 @@ article {
     font-size: 1.6em;
     font-weight: 500;
     margin-bottom: 0.5em;
-    color: #363A4B;
+    color: var(--ink);
 }
 
-#aboutContent iframe {
-    display: block;
-    width: 100%;
-}
+
 
 footer {
     text-align: center;
     border: 1px black dotted;
-    color: black;
+    color: var(--ink);
     margin: 0 1.5% 0 1.5%;
     padding: 3%;
     font-size: medium;
@@ -69,14 +64,63 @@ footer a {
     font-weight: 500;
     text-transform: uppercase;
     letter-spacing: 2px;
-    color: #363A4B;
+    color: var(--ink);
     text-decoration: none;
 }
 
 footer a:hover {
-    color: red;
+    color: var(--red);
 }
 
 .reflections {
     border: none;
+}
+
+/* ----MEDIA QUERIES ----- */
+
+/*----- TABLET---- */
+@media (max-width: 1024) {
+    #aboutContent {
+        flex-direction: column;
+        align-items: center;
+        gap: 2rem;
+    }
+
+    #aboutContent article {
+        width: 80%;
+        padding: 2%;
+    }
+
+    #aboutText {
+        padding: 0;
+    }
+}
+
+/* --- MOBILE ----- */
+
+@media (max-width:600px) {
+    #aboutContent {
+        margin: 0;
+        padding: 4% 7%;
+        gap: 1.5rem;
+    }
+
+    #aboutContent article {
+        width: 100%;
+        padding: 0;
+    }
+
+    #aboutText {
+        font-size: 1.25rem;
+        line-height: 1.5;
+    }
+
+    #aboutText h3 {
+        font-size: 1.5em;
+    }
+
+    footer {
+        margin: 5% 7%;
+        padding: 6%;
+    }
 }

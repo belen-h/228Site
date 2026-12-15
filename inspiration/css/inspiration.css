@@ -22,6 +22,9 @@
 /*---- ARTIST NAMES-- */
 .inspirationContent h3 {
     text-align: center;
+    font-size: 1.75rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
 }
 
 
@@ -73,7 +76,8 @@ article {
 
 /*  ----MEDIA QUERIES ------ */
 
-@media (max-width:1024px) {
+/* ---TABLET----- */
+@media screen and (max-width:1024px) {
     .inspirationContent {
         justify-content: center;
         gap: 20px;
@@ -85,19 +89,19 @@ article {
     }
 }
 
-@media (max-width:600px) {
+/* ---MOBILE ---- */
+@media screen and (max-width:600px) {
     .inspirationContent {
+        flex-direction: column;
+        align-items: center;
+
         width: 100%;
         padding: 4% 6%;
+        gap: 2rem;
     }
 
     .inspirationContent article {
         width: 100%;
-        padding: 4% 6%;
-    }
-
-    .inspirationContent h3 {
-        font-size: 1.75rem;
-        margin-bottom: 1rem;
+        padding: 0;
     }
 }
