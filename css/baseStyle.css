@@ -192,8 +192,15 @@ header nav a:hover {
 
 }
 
+/* REFLECTIONS SUBHEADINGS */
 .reflections h5 {
-    padding: 2.5% 1% 1.5% 0%;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--ink);
+    line-height: 1.2;
+    margin-top: 1.5em;
+    margin-bottom: 0.5em;
 }
 
 .reflections p {
@@ -269,4 +276,35 @@ code {
     background-color: #E5E1C9;
     padding: 0.1em 0.3em;
     border-radius: 2px;
+}
+
+/* MEDIA QUERIES */
+
+@media screen and (max-width:1024px) {
+    .imageGroup {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .imageGroup figure {
+        flex: 0 0 calc((100% - 1rem) /2)
+    }
+}
+
+@media screen and (max-width:600px) {
+
+    .imageGroup {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .imageGroup figure {
+        flex: auto;
+        width: 100%;
+    }
+
+    .reflections {
+        padding: 4% 6% 5%;
+    }
+    
 }
