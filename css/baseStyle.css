@@ -278,9 +278,25 @@ code {
     border-radius: 2px;
 }
 
-/* MEDIA QUERIES */
+/* ------- MEDIA QUERIES ----------- */
 
 @media screen and (max-width:1024px) {
+
+    header nav {
+        width: 85%;
+        justify-content: center;
+        gap: 2rem;
+    }
+
+    header nav a {
+        margin: 0;
+        font-size: 1rem;
+    }
+
+    .title h1 {
+        font-size: 3.75rem;
+    }
+
     .imageGroup {
         flex-wrap: wrap;
         justify-content: center;
@@ -291,7 +307,33 @@ code {
     }
 }
 
+/* ----- mobile ------ */
+
 @media screen and (max-width:600px) {
+
+    .nameLogo {
+        font-size: 65px;
+        margin-bottom: 15px;
+    }
+
+    header nav {
+        width: 95%;
+        gap: 1rem;
+        flex-wrap: wrap;
+    }
+
+    header nav a {
+        font-size: 0.875rem;
+        letter-spacing: 0.05em;
+    }
+
+    .title h1 {
+        font-size: 3rem;
+    }
+
+    .title h2 {
+        font-size: 0.875rem;
+    }
 
     .imageGroup {
         flex-direction: column;
