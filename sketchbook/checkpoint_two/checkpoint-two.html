@@ -37,8 +37,70 @@
     <section class="reflections">
       <!-- 12/9/2026 -->
       <article>
-        <h3>Entry 6: </h3>
+        <h3>Entry 6: Responsive Design</h3>
         <h4>December 9, 2026</h4>
+
+        <p>
+          After making my point of entry resposive, I knew I wanted to do the same for the rest of my website. Seeing how well my landing page adjusted to my phone made me realize how much the other pages still needed work. I wanted the same experience throughout the entire website. 
+        </p>
+        <p>
+          I started with the Inspiration page and its three column layout, Originally, the columns would get squished together as the screen became smaller, mkaing the text dificult to read and the images too small. Using media queries and flexbos, I was able to gradually change the layout from three columns to two and eventually one. It feels much more comfortable to read and view the content now. 
+        </p>
+
+        <div class="imageGroup">
+          <figure>
+            <img class="reflectionImg"
+              src="img/Inspiration-page.png"
+              alt="Three columns of artist profiles cramped and narrow">
+
+              <figcaption class="attribute">
+                Original three column layout
+              </figcaption>
+          </figure>
+
+          <figure>
+          <img class="reflectionImg"
+            src="img/inspiration-page-after-after.png"
+            alt="">
+
+            <figcaption class="attribute">
+              After
+            </figcaption>
+            </figure>
+        </div>
+
+        <p>
+          I was thankful to have a shared stylesheet, but I also realized the importance of keeping page-specific media queries in their respective stylesheets. While going through my CSS, I noticed that some of my styling overlapped with <code> baseStyle.css </code>. Once I removed the repetitive code, I was suprised by how little CSS was actually necessary for each individual page. There was still a lot of adjusting to do with the media queries, but having organized HTML helped a ton!
+        </p>
+
+        <p>
+          When I moved to the About page, I learned about <code> aspect-ration: 16 / 9 </code>. which allowed my embedded video to maintain tis original proportions regardless of the screen size. I thought that was really cool. I also had a moment where I added my media queries, reloaded the page, and wondered why the layout was still side by side. I realized I had forgotten the most important part, <code> flex-direction </code>. Once I changed it to <code> column </code>, everything came together. 
+        </p>
+
+        <div class="imageGroup">
+          <figure>
+            <img class="reflectionImg"
+              src="img/about-mobile-before-responsive.png"
+              alt="">
+
+              <figcaption class="attribute">
+                Before Responsive Design
+              </figcaption>
+          </figure>
+
+          <figure>
+          <img class="reflectionImg"
+            src="img/about-responsivess-mobile-after.png"
+            alt="">
+
+            <figcaption class="attribute">
+              After
+            </figcaption>
+            </figure>
+        </div>
+        <p>
+          I'm really glad to have taken the time to make the rest of my website responsive. It's satisfying to open my website on different devices and see how the layout adjusts. I feel like I can now give someone a good experience of my Sketchbook regardless of what device they are using. 
+        </p>
       </article>
 
 
