@@ -79,7 +79,7 @@ footer a:hover {
 /* ----MEDIA QUERIES ----- */
 
 /*----- TABLET---- */
-@media (max-width: 1024) {
+@media screen and (max-width: 1024) {
     #aboutContent {
         flex-direction: column;
         align-items: center;
@@ -98,8 +98,10 @@ footer a:hover {
 
 /* --- MOBILE ----- */
 
-@media (max-width:600px) {
+@media screen and (max-width:600px) {
     #aboutContent {
+        flex-direction: column;
+        align-items: center;
         margin: 0;
         padding: 4% 7%;
         gap: 1.5rem;
